@@ -2,7 +2,7 @@ backend:
   name: github
   repo: philippineeeeeee/les-blogs-des-collot-colombero-
   branch: main
-  client_id: REMPLACER_PAR_LE_CLIENT_ID_DE_L_APP_OAUTH
+  client_id: Ov23lipsaCGRlmEPJ80L
 
 media_folder: assets/img/posts
 public_folder: /les-blogs-des-collot-colombero-/assets/img/posts
