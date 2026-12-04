@@ -9,7 +9,25 @@ Le site est construit avec Jekyll et hébergé gratuitement par **GitHub Pages**
 Après activation de GitHub Pages (branche `main`, racine `/`) :
 **https://philippineeeeeee.github.io/les-blogs-des-collot-colombero-/**
 
-## Écrire un article sur son blog
+## Écrire sans coder : l'interface d'administration
+
+Chaque membre peut ajouter un article ou un événement **directement sur le site**, sans toucher au code :
+
+👉 **https://philippineeeeeee.github.io/les-blogs-des-collot-colombero-/admin/**
+
+- Cliquer sur « Login with GitHub » et se connecter avec son propre compte GitHub.
+- Choisir « Articles de blog » pour écrire un nouvel article (titre, date, auteur, photo facultative, texte) ou « Calendrier familial » pour ajouter un événement.
+- Cliquer sur « Publish » : l'article est publié sur le site en environ 1 minute.
+
+### Configuration à faire une seule fois (par le propriétaire du dépôt)
+
+1. **Ajouter les 6 membres comme collaborateurs** : Settings → Collaborators → Add people (chacun doit avoir un compte GitHub).
+2. **Créer une application OAuth GitHub** : github.com → Settings → Developer settings → OAuth Apps → New OAuth App :
+   - Homepage URL : `https://philippineeeeeee.github.io/les-blogs-des-collot-colombero-/`
+   - Authorization callback URL : `https://philippineeeee.github.io/les-blogs-des-collot-colombero-/admin/`
+   - Copier le **Client ID** et le coller dans `admin/config.yml` à la place de `REMPLACER_PAR_LE_CLIENT_ID_DE_L_APP_OAUTH`.
+
+## Écrire un article sur son blog (méthode manuelle, dans le code)
 
 1. Aller dans le dossier `_posts/`.
 2. Créer un fichier nommé `AAAA-MM-JJ-titre-de-larticle.md` (ex. `2027-03-10-nos-vacances.md`).
