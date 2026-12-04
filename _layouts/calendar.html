@@ -1,0 +1,42 @@
+---
+layout: default
+---
+<section class="calendar-page">
+  <header class="page-header">
+    <p class="kicker">En famille</p>
+    <h1>Calendrier familial</h1>
+    <p>Tous les événements de la famille : anniversaires, repas, vacances, sorties.</p>
+  </header>
+
+  {% assign now = 'now' | date: '%s' | plus: 0 %}
+  {% assign events = site.events | sort: "date" %}
+  {% if events.size > 0 %}
+    {% assign current_month = "" %}
+    {% for event in events %}
+      {% assign month = event.date | date: '%Y-%m' %}
+      {% if month != current_month %}
+        {% if current_month != "" %}</ul>{% endif %}
+        {% assign current_month = month %}
+        <h2 class="calendar-month">{{ event.date | date: "%B %Y" }}</h2>
+        <ul class="event-list">
+      {% endif %}
+      {% assign event_ts = event.date | date: '%s' | plus: 0 %}
+      <li class="event-item {% if event_ts < now %}event-past{% endif %}">
+        <time datetime="{{ event.date | date_to_xmlschema }}">{{ event.date | date: "%d/%m/%Y" }}</time>
+        <div>
+          <strong>{{ event.title }}</strong>
+          {% if event.category %}<span class="event-category">{{ event.category }}</span>{% endif %}
+          {% if event.author %}
+            {% assign a = site.data.members | where: "ref", event.author | first %}
+            {% if a %}<span class="event-author">ajouté par {{ a.name }}</span>{% endif %}
+          {% endif %}
+          {% if event.description %}<p>{{ event.description }}</p>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+    </ul>
+  {% else %}
+    <p>Aucun événement pour le moment.</p>
+  {% endif %}
+  <p class="post-back"><a href="{{ '/' | relative_url }}">← Retour à l'accueil</a></p>
+</section>

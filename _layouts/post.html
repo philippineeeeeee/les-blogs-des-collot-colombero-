@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign author = site.data.members | where: "ref", page.author | first %}
+<article class="post">
+  <header class="post-header">
+    <p class="kicker">
+      {% if author %}
+        <a href="{{ '/blog/' | append: author.ref | append: '/' | relative_url }}">{{ author.name }}</a>
+      {% endif %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time>
+    </p>
+    <h1 class="post-title">{{ page.title }}</h1>
+  </header>
+  {% if page.image %}
+    <img class="post-image" src="{{ page.image | relative_url }}" alt="{{ page.title }}">
+  {% endif %}
+  <div class="post-content">
+    {{ content }}
+  </div>
+  {% include reactions.html %}
+  <p class="post-back"><a href="{{ '/' | relative_url }}">← Retour à l'accueil</a></p>
+</article>

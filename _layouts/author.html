@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{% assign m = site.data.members | where: "ref", page.member | first %}
+<section class="author-page">
+  <header class="author-header" style="--member-color: {{ m.color }}">
+    <img class="author-avatar" src="{{ '/assets/img/avatars/' | append: m.ref | append: '.svg' | relative_url }}" alt="Avatar de {{ m.name }}">
+    <div>
+      <p class="kicker">Blog familial</p>
+      <h1>{{ m.name }}</h1>
+      <p class="author-bio">{{ m.bio }}</p>
+    </div>
+  </header>
+
+  {% assign posts = site.posts | where: "author", m.ref | sort: "date" | reverse %}
+  {% if posts.size > 0 %}
+    <ol class="post-list">
+      {% for post in posts %}
+        <li class="post-list-item">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          {% if post.excerpt %}<p class="post-excerpt">{{ post.excerpt | strip_html | truncate: 140 }}</p>{% endif %}
+        </li>
+      {% endfor %}
+    </ol>
+  {% else %}
+    <p>{{ m.name }} n'a pas encore publié d'article.</p>
+  {% endif %}
+  <p class="post-back"><a href="{{ '/' | relative_url }}">← Retour à l'accueil</a></p>
+</section>

@@ -1,0 +1,11 @@
+title: "Les blogs des Collot-Colombero"
+description: "Le site de la famille : les blogs de Sébastien, Sophie, Blandine, Jean-Jacques, Éléonore et Philippine."
+url: "https://philippineeeeeee.github.io"
+baseurl: "/les-blogs-des-collot-colombero-"
+lang: fr
+timezone: Europe/Paris
+markdown: kramdown
+permalink: /blog/:categories/:title/
+collections:
+  events:
+    output: false

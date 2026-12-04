@@ -1,0 +1,24 @@
+- ref: sebastien
+  name: Sébastien
+  color: "#b4552d"
+  bio: "Le blog de Sébastien, membre de la famille Collot-Colombero."
+- ref: sophie
+  name: Sophie
+  color: "#6b7f59"
+  bio: "Le blog de Sophie, membre de la famille Collot-Colombero."
+- ref: blandine
+  name: Blandine
+  color: "#7a5ea8"
+  bio: "Le blog de Blandine, membre de la famille Collot-Colombero."
+- ref: jean-jacques
+  name: Jean-Jacques
+  color: "#2e6f8e"
+  bio: "Le blog de Jean-Jacques, membre de la famille Collot-Colombero."
+- ref: eleonore
+  name: Éléonore
+  color: "#c2497d"
+  bio: "Le blog d'Éléonore, membre de la famille Collot-Colombero."
+- ref: philippine
+  name: Philippine
+  color: "#b98a2f"
+  bio: "Le blog de Philippine, membre de la famille Collot-Colombero."
