@@ -9,7 +9,18 @@ Le site est construit avec Jekyll et hébergé gratuitement par **GitHub Pages**
 Après activation de GitHub Pages (branche `main`, racine `/`) :
 **https://philippineeeeeee.github.io/les-blogs-des-collot-colombero-/**
 
-## Écrire sans coder : l'interface d'administration
+## Écrire sans coder — méthode simple (recommandée)
+
+Depuis n'importe quelle page du site, cliquez sur le bouton **« ✏️ Écrire un article »** (en haut à droite, ou en bas de page) :
+- GitHub s'ouvre avec un **modèle d'article pré-rempli** (titre, date, auteur, photo facultative)
+- Remplissez le titre, changez `author:` avec votre prénom, écrivez le texte
+- Cliquez sur **« Commit changes »** → l'article est publié sur le site en ~1 minute
+
+Même principe pour le calendrier avec le bouton **« 📅 Ajouter un événement »** en bas de page.
+
+> Chacun doit être **collaborateur** du dépôt (Settings → Collaborators) et connecté à son compte GitHub. Fonctionne sur tous les navigateurs et appareils.
+
+## Écrire sans coder : l'interface d'administration (navigateur récent requis)
 
 Chaque membre peut ajouter un article ou un événement **directement sur le site**, sans toucher au code :
 
