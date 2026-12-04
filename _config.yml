@@ -5,7 +5,7 @@ baseurl: "/les-blogs-des-collot-colombero-"
 lang: fr
 timezone: Europe/Paris
 markdown: kramdown
-permalink: /blog/:categories/:title/
+permalink: /blog/:title/
 collections:
   events:
     output: false
