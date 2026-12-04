@@ -1,0 +1,36 @@
+---
+layout: default
+---
+<section class="masthead">
+  <p class="masthead-kicker">Le site de la famille</p>
+  <h1>{{ site.title }}</h1>
+  <p class="masthead-sub">Six blogs, une famille. Chacun écrit ici, tout le monde lit tout.</p>
+</section>
+
+<section id="blogs" class="members-grid">
+  {% for m in site.data.members %}
+    {% assign member_posts = site.posts | where: "author", m.ref | sort: "date" | reverse %}
+    {% assign latest = member_posts | first %}
+    <article class="member-card" style="--member-color: {{ m.color }}">
+      <img class="member-avatar" src="{{ '/assets/img/avatars/' | append: m.ref | append: '.svg' | relative_url }}" alt="Avatar de {{ m.name }}">
+      <div class="member-body">
+        <h2 class="member-name">{{ m.name }}</h2>
+        <p class="member-bio">{{ m.bio }}</p>
+        {% if latest %}
+          <p class="member-latest">
+            Dernier article :
+            <a href="{{ latest.url | relative_url }}">{{ latest.title }}</a>
+            <time datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: "%d/%m/%Y" }}</time>
+          </p>
+        {% else %}
+          <p class="member-latest">Aucun article pour le moment.</p>
+        {% endif %}
+        <a class="member-link" href="{{ '/blog/' | append: m.ref | append: '/' | relative_url }}">Voir le blog de {{ m.name }} →</a>
+      </div>
+    </article>
+  {% endfor %}
+</section>
+
+<section class="home-links">
+  <a class="home-cta" href="{{ '/calendrier/' | relative_url }}">Voir le calendrier familial 📅</a>
+</section>

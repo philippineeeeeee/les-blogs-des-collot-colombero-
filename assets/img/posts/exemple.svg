@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#e9dfce"/>
+  <circle cx="640" cy="110" r="60" fill="#e8b04b"/>
+  <path d="M0 300 L220 140 L400 300 Z" fill="#6b7f59"/>
+  <path d="M260 300 L520 110 L800 300 Z" fill="#54644a"/>
+  <rect y="300" width="800" height="100" fill="#b4552d"/>
+  <text x="400" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#f7f3ec">Photo de famille (exemple)</text>
+</svg>
