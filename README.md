@@ -6,7 +6,11 @@ Le site est construit avec Jekyll et hébergé gratuitement par **GitHub Pages**
 
 ## Voir le site
 
-Après activation de GitHub Pages (branche `main`, racine `/`) :
+Le site est **accessible à toute personne qui possède le lien** (aucun mot de passe) :
+
+Partagez simplement ce lien à la famille : tout le monde peut lire les 6 blogs et le calendrier.
+
+Adresse :
 **https://philippineeeeeee.github.io/les-blogs-des-collot-colombero-/**
 
 ## Écrire sans coder — méthode simple (recommandée)
@@ -19,24 +23,6 @@ Depuis n'importe quelle page du site, cliquez sur le bouton **« ✏️ Écrire 
 Même principe pour le calendrier avec le bouton **« 📅 Ajouter un événement »** en bas de page.
 
 > Chacun doit être **collaborateur** du dépôt (Settings → Collaborators) et connecté à son compte GitHub. Fonctionne sur tous les navigateurs et appareils.
-
-## Écrire sans coder : l'interface d'administration (navigateur récent requis)
-
-Chaque membre peut ajouter un article ou un événement **directement sur le site**, sans toucher au code :
-
-👉 **https://philippineeeeeee.github.io/les-blogs-des-collot-colombero-/admin/**
-
-- Cliquer sur « Login with GitHub » et se connecter avec son propre compte GitHub.
-- Choisir « Articles de blog » pour écrire un nouvel article (titre, date, auteur, photo facultative, texte) ou « Calendrier familial » pour ajouter un événement.
-- Cliquer sur « Publish » : l'article est publié sur le site en environ 1 minute.
-
-### Configuration à faire une seule fois (par le propriétaire du dépôt)
-
-1. **Ajouter les 6 membres comme collaborateurs** : Settings → Collaborators → Add people (chacun doit avoir un compte GitHub).
-2. **Créer une application OAuth GitHub** : github.com → Settings → Developer settings → OAuth Apps → New OAuth App :
-   - Homepage URL : `https://philippineeeeeee.github.io/les-blogs-des-collot-colombero-/`
-   - Authorization callback URL : `https://philippineeeee.github.io/les-blogs-des-collot-colombero-/admin/`
-   - Copier le **Client ID** et le coller dans `admin/config.yml` à la place de `REMPLACER_PAR_LE_CLIENT_ID_DE_L_APP_OAUTH`.
 
 ## Écrire un article sur son blog (méthode manuelle, dans le code)
 
